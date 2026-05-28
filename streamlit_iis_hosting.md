@@ -1,7 +1,7 @@
 # Hosting Streamlit on IIS with WebSocket Support
 ## A Real-World Case Study: `streamlit.example.com`
 
-> **Author:** Opal ERP Team  
+> **Author:** Dev Team  
 > **Date:** May 2026  
 > **Scenario:** Hosting a Streamlit Python app on Windows Server via IIS as a reverse proxy, accessible publicly at `https://streamlit.example.com`
 
@@ -298,11 +298,11 @@ streamlit run app.py
 
 # Run them separately:
 # Terminal 1 (Backend):
-cd opal-ocr-backend
+cd your-backend
 python run_server.py        # Starts FastAPI on port 8000
 
 # Terminal 2 (Frontend):
-cd opal-ocr-frontend
+cd your-frontend
 streamlit run app.py        # Starts Streamlit on port 8501
 ```
 
@@ -613,4 +613,4 @@ Invoke-WebRequest -Uri "http://127.0.0.1:8501" -UseBasicParsing
 
 ---
 
-*This document was written based on a real deployment of the Opal OCR Frontend (Streamlit) at `streamlit.example.com` on Windows Server with IIS 10. Every problem documented here was encountered and resolved in production.*
+*This document was written based on a real production deployment of a Streamlit app at `streamlit.example.com` on Windows Server with IIS 10. Every problem documented here was encountered and resolved in production.*
